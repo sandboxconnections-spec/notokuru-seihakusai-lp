@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>のとくる？｜能登だからできる体験</title>
+<meta name="description" content="能登に呼ばれて、思いもよらない体験を。青柏祭をはじめ、世界に誇る能登の祭り・里山里海を体験できる「のとくる？」">
+<meta property="og:title" content="のとくる？｜能登だからできる体験">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+JP:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+<style>
+  :root{
+    --blue:#0008b3;
+    --blue-deep:#001aa0;
+    --navy:#092540;
+    --navy2:#274a7d;
+    --ink:#434343;
+    --line:#d9d9d9;
+    --serif:'Noto Serif JP',serif;
+    --sans:'Noto Sans JP',sans-serif;
+    --label:'Marcellus',serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--serif);color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:fixed;top:0;left:0;width:100%;z-index:50;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:18px 48px;
+    background:rgba(255,255,255,.9);backdrop-filter:blur(6px);
+    border-bottom:1px solid rgba(0,0,0,.05);
+  }
+  .brand{font-family:var(--label);font-size:22px;letter-spacing:.18em;color:var(--navy);font-weight:600}
+  header.site nav ul{display:flex;gap:26px;list-style:none}
+  header.site nav a{font-family:var(--sans);font-size:14px;color:#333;transition:color .2s}
+  header.site nav a:hover{color:var(--blue)}
+  header.site .socials{display:flex;gap:16px;font-size:20px;color:var(--navy)}
+  header.site .socials a:hover{color:var(--blue)}
+  .menu-btn{display:none;border:none;background:none;font-size:26px;color:var(--navy);cursor:pointer}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;min-height:78vh;display:flex;align-items:flex-end;
+    background:url("https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8Dveq4/s-3163x1381_v-frms_webp_fe76c64a-92e8-4881-ae4a-bd5d301174ba.webp") center/cover no-repeat;
+  }
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,37,64,.15),rgba(9,37,64,.55))}
+  .hero-inner{position:relative;z-index:2;color:#fff;padding:0 48px 64px}
+  .hero h1{font-family:var(--label);font-size:48px;letter-spacing:.2em;font-weight:600;line-height:1.3}
+  .hero p{font-family:var(--serif);font-size:18px;margin-top:14px;letter-spacing:.08em;max-width:560px}
+  .hero .cta{
+    display:inline-flex;align-items:center;gap:10px;margin-top:28px;
+    background:#fff;color:var(--blue);font-family:var(--sans);font-weight:700;letter-spacing:.08em;
+    padding:14px 30px;border-radius:8px;transition:transform .2s;
+  }
+  .hero .cta:hover{transform:scale(1.03)}
+
+  /* ---------- Section base ---------- */
+  section{padding:90px 32px}
+  .wrap{max-width:1000px;margin:0 auto}
+  .sec-head{text-align:center;margin-bottom:48px}
+  .sec-head .en{display:block;font-family:var(--label);color:var(--blue);font-size:14px;letter-spacing:.2em;margin-bottom:12px}
+  .sec-head .ja{font-family:var(--serif);font-size:24px;font-weight:800;letter-spacing:.12em}
+
+  /* ---------- Concept ---------- */
+  .concept{background:#fff;text-align:center}
+  .concept .lead{font-size:16px;font-weight:700;margin-bottom:18px}
+  .concept .body{font-size:14px;font-weight:700;line-height:2.2;letter-spacing:.06em;color:var(--ink)}
+  .concept .big{font-family:var(--label);font-size:24px;letter-spacing:.2em;color:#000;margin-bottom:8px}
+  .concept-img{margin-top:40px;border-radius:8px;overflow:hidden}
+  .concept-img img{width:100%;height:320px;object-fit:cover}
+
+  /* ---------- Feature ---------- */
+  .feature{background:#fafafa}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .card{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.05)}
+  .card .ph{height:200px;background-size:cover;background-position:center}
+  .card .c-body{padding:22px}
+  .card h3{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:800;letter-spacing:.1em;color:var(--ink);margin-bottom:12px}
+  .card h3::before{content:"";width:10px;height:10px;background:var(--blue);border-radius:2px;display:inline-block}
+  .card p{font-size:14px;line-height:2;letter-spacing:.04em}
+
+  /* ---------- Flow ---------- */
+  .flow{background:linear-gradient(160deg,#1632a1ee,#0008b3f0);color:#fff}
+  .flow .sec-head .en{color:#fff}
+  .steps{max-width:760px;margin:0 auto}
+  .step{display:flex;gap:18px;padding-bottom:34px;position:relative}
+  .step:not(:last-child)::after{content:"";position:absolute;left:23px;top:54px;bottom:6px;width:1px;background:rgba(255,255,255,.5)}
+  .step .num{
+    flex:none;width:48px;height:48px;border-radius:50%;background:#fff;color:var(--blue);
+    display:flex;align-items:center;justify-content:center;font-family:var(--label);font-size:22px;font-weight:700;z-index:2;
+  }
+  .step .s-body{padding-top:4px}
+  .step h4{font-size:18px;font-weight:600;letter-spacing:.08em;margin-bottom:6px}
+  .step p{font-size:14px;line-height:2;letter-spacing:.04em;opacity:.95}
+  .flow .cta,.price .cta{
+    display:flex;align-items:center;justify-content:center;gap:10px;margin:40px auto 0;max-width:320px;
+    font-family:var(--sans);font-weight:700;letter-spacing:.06em;padding:18px;border-radius:8px;transition:transform .2s;
+  }
+  .flow .cta{background:#fff;color:var(--blue)}
+  .price .cta{background:var(--blue);color:#fff}
+  .flow .cta:hover,.price .cta:hover{transform:scale(1.02)}
+
+  /* ---------- Price ---------- */
+  .price{background:#fff}
+  .price-list{max-width:760px;margin:0 auto;border-top:1px solid var(--line)}
+  .price-list li{display:flex;justify-content:space-between;align-items:center;padding:18px 4px;border-bottom:1px solid var(--line);list-style:none}
+  .price-list .name{font-size:15px;letter-spacing:.04em}
+  .price-list .yen{font-size:15px;font-weight:700;color:var(--blue)}
+  .price-note{max-width:760px;margin:18px auto 0;font-size:13px;line-height:2;color:#666}
+
+  /* ---------- FAQ ---------- */
+  .faq{background:#fafafa}
+  .faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+  .qa{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+  .qa button{
+    width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;
+    background:none;border:none;cursor:pointer;padding:18px 20px;text-align:left;
+  }
+  .qa .q{display:flex;align-items:center;gap:16px}
+  .qa .badge{flex:none;width:42px;height:42px;border-radius:50%;background:var(--blue);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-family:var(--label);font-size:20px;font-weight:700}
+  .qa .qt{font-size:15px;letter-spacing:.04em;color:var(--ink)}
+  .qa .arrow{color:var(--blue);transition:transform .3s}
+  .qa.open .arrow{transform:rotate(180deg)}
+  .qa .ans{max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .qa.open .ans{max-height:400px}
+  .qa .a-inner{display:flex;gap:16px;padding:0 20px 20px}
+  .qa .badge.a{background:#fff;color:var(--blue);border:1px solid var(--blue)}
+  .qa .at{font-size:14px;line-height:2;letter-spacing:.04em;color:var(--ink)}
+
+  /* ---------- Access ---------- */
+  .access{background:#fff}
+  .map{border-radius:6px;overflow:hidden;height:360px;margin-bottom:16px}
+  .map iframe{width:100%;height:100%;border:0}
+  .access-list{max-width:760px;margin:0 auto;list-style:none}
+  .access-list li{padding:16px 0;border-bottom:1px solid var(--line)}
+  .access-list .t{font-size:15px;color:var(--blue);margin-bottom:4px;letter-spacing:.06em}
+  .access-list .d{font-size:14px;line-height:2;letter-spacing:.04em}
+
+  /* ---------- Footer ---------- */
+  footer{background:#fff;border-top:1px solid var(--line);text-align:center;padding:56px 32px}
+  footer .f-brand{font-family:var(--label);font-size:22px;letter-spacing:.2em;margin-bottom:20px}
+  footer .f-socials{display:flex;gap:18px;justify-content:center;font-size:22px;color:#000;margin-bottom:24px}
+  footer .copy{font-size:12px;color:#666;letter-spacing:.06em}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:840px){
+    header.site{padding:14px 20px}
+    header.site nav{position:fixed;inset:0;background:rgba(9,37,64,.97);transform:translateX(100%);transition:transform .3s;display:flex;align-items:center;justify-content:center}
+    header.site nav.show{transform:translateX(0)}
+    header.site nav ul{flex-direction:column;gap:26px;text-align:center}
+    header.site nav a{color:#fff;font-size:18px}
+    header.site .socials{display:none}
+    .menu-btn{display:block;z-index:60;color:var(--navy)}
+    header.site nav.show ~ .menu-btn{color:#fff}
+    .hero h1{font-size:34px}
+    .cards{grid-template-columns:1fr}
+    section{padding:64px 24px}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="brand">のとくる？</div>
+  <nav id="nav">
+    <ul>
+      <li><a href="#concept">ごあいさつ</a></li>
+      <li><a href="#feature">能登だからできる体験</a></li>
+      <li><a href="#flow">体験の流れ</a></li>
+      <li><a href="#price">料金体系</a></li>
+      <li><a href="#faq">よくあるご質問</a></li>
+      <li><a href="#access">アクセス</a></li>
+    </ul>
+  </nav>
+  <div class="socials">
+    <a href="https://www.instagram.com/noto_kuru/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://apps.apple.com/jp/app/%E3%81%BB%E3%81%8F%E3%81%95%E3%82%93/id6745260910" target="_blank" rel="noopener" aria-label="App Store"><i class="fa-brands fa-apple"></i></a>
+    <a href="https://play.google.com/store/apps/details?id=tokyo.eventos.hokusan" target="_blank" rel="noopener" aria-label="Google Play"><i class="fa-brands fa-google-play"></i></a>
+  </div>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー"><span class="material-icons">menu</span></button>
+</header>
+
+<!-- Hero -->
+<section class="hero" style="padding:0">
+  <div class="hero-inner">
+    <h1>YOBARE</h1>
+    <p>能登に呼ばれて、思いもよらない体験を。<br>世界に誇る祭りと里山里海が、あなたを待っています。</p>
+    <a class="cta" href="https://seihakusai2026.peatix.com/" target="_blank" rel="noopener">
+      <i class="fa-solid fa-calendar-days"></i> ご予約はこちら
+    </a>
+  </div>
+</section>
+
+<!-- Concept -->
+<section id="concept" class="concept">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">CONCEPT</span>
+      <span class="big">YOBARE</span>
+    </div>
+    <p class="lead">能登ってね、</p>
+    <p class="body">
+      ふと呼ばれて<br>思いもよらない体験をした。<br>
+      こんな楽しい場所があったなんて。<br>
+      きっとまだまだ見たことのないものがあるのだろう。<br>
+      呼ばれてよかった。<br>
+      次は僕が呼んでみようかな。<br>
+      呼ぼう、この場所に。
+    </p>
+    <div class="concept-img">
+      <img src="https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8Dveq4/s-4032x3024_v-frms_webp_549f59ef-4990-4b2c-99ef-ee2f17681b68_middle.webp" alt="能登の風景">
+    </div>
+  </div>
+</section>
+
+<!-- Feature -->
+<section id="feature" class="feature">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">FEATURE</span>
+      <span class="ja">能登だからできる体験</span>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="ph" style="background-image:url('https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8Dveq4/s-4032x3024_v-frms_webp_b50d02e7-d436-43ea-a868-80c036b05677_middle.webp')"></div>
+        <div class="c-body">
+          <h3>世界に誇る文化財</h3>
+          <p>「青柏祭」「奉燈祭り」「火祭り」などの世界に誇るべき日本の文化財の数々。300を超える祭りの数々から食文化、伝統工芸を見て、感じて、学ぶことができます。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph" style="background-image:url('https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8Dveq4/s-4032x3024_v-frms_webp_59eb0af5-f49d-40b6-b52a-94ecec6f0eeb_middle.webp')"></div>
+        <div class="c-body">
+          <h3>自然豊かな里山・里海</h3>
+          <p>ユネスコ無形文化遺産にも登録された能登の里山・里海。自然と共に暮らし、自然と共に創り上げた歴史を感じることができます。「能登は優しや、土までも」と言われる能登を直接感じてください。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph" style="background-image:url('https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8Dveq4/s-1836x1252_v-frms_webp_efa5c5b0-1f20-44dd-b894-ddf9ef5517f8_middle.webp')"></div>
+        <div class="c-body">
+          <h3>ここでしか味わえない熱気</h3>
+          <p>筆の一本にまで魂を込め作り上げる工芸品、何十人もの人が担ぐ宝燈や曳山を、力を合わせ、作り上げる祭りの数々は芸術品であります。ぜひ現地でその熱気を一緒に味わいましょう！</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Flow -->
+<section id="flow" class="flow">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">FLOW</span>
+      <span class="ja">体験の流れ</span>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <div class="s-body"><h4>ご予約</h4><p>当サイトの予約フォームより事前予約をお願いいたします。</p></div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div class="s-body"><h4>ご来場</h4><p>電車・バスもしくはお車で集合場所までお越しください。</p></div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div class="s-body"><h4>受付・集合</h4><p>スタッフがお出迎え。チケットの確認をして、当日の流れをご説明します。</p></div>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <div class="s-body"><h4>みんなでひく！</h4><p>いよいよ本番。合図とともに、みんなで綱を引っ張ります。声を合わせて、全力で！<br><br>※曳き手への参加は自由参加であり、一般の方と一緒に曳山をひくことになります。</p></div>
+      </div>
+      <div class="step">
+        <div class="num">5</div>
+        <div class="s-body"><h4>記念撮影</h4><p>でかやまをバックに記念写真を。「ひいたよ！」という思い出を形に残してください。</p></div>
+      </div>
+    </div>
+    <a class="cta" href="https://seihakusai2026.peatix.com/" target="_blank" rel="noopener"><i class="fa-solid fa-calendar-days"></i> ご予約はこちら</a>
+  </div>
+</section>
+
+<!-- Price -->
+<section id="price" class="price">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">PRICE</span>
+      <span class="ja">料金体系</span>
+    </div>
+    <ul class="price-list">
+      <li><span class="name">プレミアムプラン</span><span class="yen">13,500円/人</span></li>
+      <li><span class="name">スタンダードプラン</span><span class="yen">4,500円/人</span></li>
+      <li><span class="name">ファミリープラン</span><span class="yen">4,050円/人</span></li>
+      <li><span class="name">前夜祭プラン</span><span class="yen">6,700円/人</span></li>
+    </ul>
+    <p class="price-note">
+      ※1：他プランは、「ほくさん！」のアプリ上もしくはチケット申込よりご確認ください。<br>
+      ※2：チケット料金には、ガイド費用と限定グッズ費用が含まれます。
+    </p>
+    <a class="cta" href="https://seihakusai2026.peatix.com/" target="_blank" rel="noopener"><i class="fa-solid fa-calendar-days"></i> ご予約はこちら</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">FAQ</span>
+      <span class="ja">よくあるご質問</span>
+    </div>
+    <div class="faq-list">
+      <div class="qa open">
+        <button><span class="q"><span class="badge">Q</span><span class="qt">子どもも参加できますか？</span></span><span class="material-icons arrow">arrow_drop_up</span></button>
+        <div class="ans"><div class="a-inner"><span class="badge a">A</span><span class="at">はい、小さなお子さんも保護者の方と一緒であれば参加できます。綱を引っ張るだけなので、難しいことはありません。みんなで声を合わせて引っ張るのが醍醐味です！</span></div></div>
+      </div>
+      <div class="qa">
+        <button><span class="q"><span class="badge">Q</span><span class="qt">危なくないですか？</span></span><span class="material-icons arrow">arrow_drop_up</span></button>
+        <div class="ans"><div class="a-inner"><span class="badge a">A</span><span class="at">当日はスタッフが常に安全を確認しながら進行します。小さなお子さんや初めての方でも安心してご参加いただけます。</span></div></div>
+      </div>
+      <div class="qa">
+        <button><span class="q"><span class="badge">Q</span><span class="qt">なにを着ていけばいいですか？</span></span><span class="material-icons arrow">arrow_drop_up</span></button>
+        <div class="ans"><div class="a-inner"><span class="badge a">A</span><span class="at">動きやすい服装であれば何でもOKです。チケットに付属の手ぬぐいを首に巻いて参加してください。ヒールやサンダルは避け、必ず運動靴でお越しください。5月初旬の七尾は昼間は暖かいですが、朝夕は少し肌寒いこともあるので1枚羽織るものがあると安心です。</span></div></div>
+      </div>
+      <div class="qa">
+        <button><span class="q"><span class="badge">Q</span><span class="qt">雨天はどうなりますか？</span></span><span class="material-icons arrow">arrow_drop_up</span></button>
+        <div class="ans"><div class="a-inner"><span class="badge a">A</span><span class="at">青柏祭は小雨決行です。大雨・荒天の場合は主催側の判断で変更となる場合があります。詳細は公式サイトまたはほくさん！アプリでご確認ください。</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Access -->
+<section id="access" class="access">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">ACCESS</span>
+      <span class="ja">アクセス</span>
+    </div>
+    <div class="map">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d199.02842173220435!2d136.96369459971575!3d37.04664506139351!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sja!2sjp!4v1775989906490!5m2!1sja!2sjp" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <ul class="access-list">
+      <li><p class="t">電車でお越しの方</p><p class="d">JR七尾駅より徒歩5分</p></li>
+      <li><p class="t">バスでお越しの方</p><p class="d">JR七尾駅より徒歩5分</p></li>
+      <li><p class="t">お車でお越しの方</p><p class="d">能登食祭市場もしくはJR七尾駅周辺駐車場が会場より近くおすすめです。<br>当日は混雑が予想されますので、お気をつけてお越しください。</p></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="f-brand">のとくる？</div>
+  <div class="f-socials">
+    <a href="https://www.instagram.com/noto_kuru/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://apps.apple.com/jp/app/%E3%81%BB%E3%81%8F%E3%81%95%E3%82%93/id6745260910" target="_blank" rel="noopener" aria-label="App Store"><i class="fa-brands fa-apple"></i></a>
+    <a href="https://play.google.com/store/apps/details?id=tokyo.eventos.hokusan" target="_blank" rel="noopener" aria-label="Google Play"><i class="fa-brands fa-google-play"></i></a>
+  </div>
+  <p class="copy">©︎SandBoxConnections2026</p>
+</footer>
+
+<script>
+  // モバイルメニュー
+  const nav = document.getElementById('nav');
+  const menuBtn = document.getElementById('menuBtn');
+  menuBtn.addEventListener('click', () => nav.classList.toggle('show'));
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.classList.remove('show')));
+
+  // FAQアコーディオン
+  document.querySelectorAll('.qa button').forEach(btn => {
+    btn.addEventListener('click', () => btn.parentElement.classList.toggle('open'));
+  });
+</script>
+</body>
+</html>
